@@ -123,7 +123,6 @@ For issues related to this plugin, please contact:
 
 ## Changelog
 
-### 8.2
 - Updated compatibility with WooCommerce 8.x
 - Enhanced security and encryption handling
 - Improved logging mechanisms
